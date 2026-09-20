@@ -4,7 +4,7 @@ A simple, interactive web tool that allows users to look up information about ba
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.xn--msiu-goa8b.vn/github/bank-info](https://www.xn--msiu-goa8b.vn/github/bank-info)
+Check out the live demo: [https://www.sieu.io.vn/github/bank-info](https://www.sieu.io.vn/github/bank-info)
 
 ## ✨ Features
 
